@@ -146,6 +146,7 @@ A simulação demonstra que, num ambiente clínico estocástico, **operar perto 
 
 ## 7. Funcionalidades Extra (Opcional)
 Não foram implementadas funcionalidades extra neste projeto; o desenvolvimento focou-se integralmente nos requisitos base especificados no enunciado (motor DES, métricas de teoria das filas, visualização gráfica em matplotlib, interface gráfica em FreeSimpleGUI e validação através de teste_simulador.py).
+
 ---
 
 ## 8. Autores
